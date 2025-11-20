@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  investor: one
+  amount_invested: 9.99
+
+two:
+  investor: two
+  amount_invested: 9.99
